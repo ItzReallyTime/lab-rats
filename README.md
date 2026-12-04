@@ -15,11 +15,11 @@ Players connect to each other directly (peer-to-peer, using WebRTC). The free Pe
 | Action | Key |
 |---|---|
 | Move | W A S D |
-| Jump | Space |
+| Jump (tap for a short hop, hold for full height) | Space |
 | Look and aim | Mouse (click **Play** to lock it; or hold right-click) |
-| Punch combo (4 hits, last one launches) | Left-click, hold to keep swinging |
+| Combo: 3 punches and a launching kick (the kick breaks blocks) | Left-click, hold to keep swinging |
 | Block (takes 20% damage) | F |
-| Dash | Q |
+| Dash (dodges hits, works once in the air) | Q |
 | Moves | 1, 2, 3, 4 |
 | Ultimate (when the pink bar is full) | G |
 | Scoreboard | Tab |
@@ -33,6 +33,10 @@ Players connect to each other directly (peer-to-peer, using WebRTC). The free Pe
 | Nikola Tesla | Lightning Bolt | Tesla Coil (turret) | Arc Dash | Chain Lightning | Wardenclyffe Storm |
 | Isaac Newton | Apple Lob | Gravity Slam | Third Law (counter) | Inertia Push (cone) | Principia (apple meteor) |
 | Marie Curie | Radium Pulse | Polonium Pool (poison zone) | Isotope Step | Half-Life (delayed bomb) | Chain Reaction |
+| Galileo Galilei | Twin Spheres (falling spheres) | Telescope Beam (long range) | Pendulum (launcher) | Moons of Jupiter (orbiting moons) | Starry Messenger (meteor shower) |
+| Charles Darwin | Finch Flock (three homing birds) | Survival Instinct (speed and damage buff) | Beetle Charge | Adaptation (heal) | Natural Selection (grow bigger and stronger) |
+| Michael Faraday | Induction Spark (homing) | Faraday Cage (blocks all hits) | Magnetic Pull (yank) | Dynamo Field (shock aura) | Electromagnetic Storm |
+| Stephen Hawking | Hawking Radiation | Event Horizon (black hole) | Wormhole (teleport) | Singularity (pull) | Big Bang |
 
 ## Tweaking
 
